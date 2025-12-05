@@ -2,7 +2,7 @@
 
 ![Version](https://img.shields.io/badge/version-2.0-blue.svg) ![Docker](https://img.shields.io/badge/docker-automated-2496ED.svg) ![AI](https://img.shields.io/badge/AI-Llama3-orange.svg)
 
-> **Note du Développeur :** Ce projet marque ma première expérience complète en développement Full Stack. Il a été conçu pour explorer l'intégration d'Intelligences Artificielles génératives locales (Ollama) dans une architecture web moderne et conteneurisée.
+> **Note Personnelle :**  Je ne suis pas développeur professionnel. Ce projet est né d'un besoin personnel d'apprentissage et d'une curiosité pour l'intégration des IA génératives dans des applications concrètes. Les niveaux de langues (Anglais/Français Pro et Espagnol Débutant) reflètent mes propres objectifs actuels. J'ai construit cet outil pour m'aider au quotidien, et vu son efficacité, j'ai décidé de le partager. J'espère qu'il vous sera aussi utile qu'à moi, que ce soit pour apprendre ou pour découvrir comment faire tourner une IA en local !
 
 ---
 
